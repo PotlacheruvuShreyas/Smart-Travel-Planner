@@ -2,8 +2,8 @@
 
 **Author:** Potlacheruvu Shreyas
 
-- **GitHub repository:** _add link_
-- **Live website:** _add link_
+- **GitHub repository:** [Repository](https://github.com/PotlacheruvuShreyas?tab=repositories)
+- **Live website:** [Live_link](https://potlacheruvushreyas.github.io/Smart-Travel-Planner/)
 
 ## Project description
 TripWise is a single-page travel planning website built with HTML, CSS and vanilla JavaScript in one file (`index.html`). Users can search a destination, check its weather and local time, convert a budget, plan a day-wise itinerary, compare two places and save multiple trips.
