@@ -97,7 +97,6 @@ Weather and exchange rates are kept only in application state. Damaged data is b
 On desktop there is a left sidebar and two-column cards. Below 1000px cards stack and the forecast scrolls sideways. Below 760px the sidebar becomes a bottom navigation bar and the search takes the full width.
 
 ## Screenshots
-Add your images to a `screenshots/` folder.
 
 ![Dashboard](screenshots/dashboard.png)
 ![Itinerary](screenshots/itinerary.png)
